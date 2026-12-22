@@ -341,7 +341,7 @@ namespace WebUI {
                 j.member("WebSocketPort", std::to_string(WebUI_Server::port()));
                 j.member("HostName", WiFi.getHostname());
                 j.member("WiFiMode", modeName());
-                j.member("FlashFileSystem", "LittleFS");
+                j.member("FlashFileSystem", "none");
                 j.member("HostPath", "/");
                 j.member("Time", "none");
                 std::string axisLetters;
